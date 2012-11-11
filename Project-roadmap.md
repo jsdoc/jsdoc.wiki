@@ -14,7 +14,7 @@ The roadmap is subject to change at any time.
     + Reorganize the tree as a Node.js-style project, and isolate Rhino-specific code ([#210](https://github.com/jsdoc3/jsdoc/issues/210)).
     + Add support for templates to generate output asynchronously.
 
-TODO: Add previously completed improvements.
+TODO: Add previously completed enhancements.
 
 # Version 3.2 (January 2013) #
 
@@ -30,6 +30,8 @@ TODO: complete!
 
 1. Optimize JSDoc's performance on Node.js.
 2. Enable JSDoc to watch selected files, then regenerate output when the files have changed. (May require Node.js.)
+
+TODO: complete!
 
 # Archived roadmaps #
 
