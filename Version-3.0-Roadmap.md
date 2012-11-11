@@ -27,7 +27,7 @@
             return this._name;
         }
     }
-    ````
+    ```
 
 3. ✓ Support documenting CommonJS modules with exported symbols.
 
@@ -42,6 +42,7 @@
      */
     exports.doit = function(){
     }
+    ```
 
 4. ✓ Add `@default` tag. Support automatic `@default` for simple values types like strings, numbers, null, or named variables.
 
