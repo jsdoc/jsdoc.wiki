@@ -1,4 +1,4 @@
-h1. The JSDoc 3 wiki
+# The JSDoc 3 wiki
 
 Welcome to the JSDoc 3 wiki!
 
